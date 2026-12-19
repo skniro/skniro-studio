@@ -168,7 +168,7 @@
         <p class="char-sub" style="color:${c.accent}">${pick(c.sub)}</p>
         <h3 class="char-name">${name}${c.en && L.getLang() !== 'en' ? ` <small>${c.en}</small>` : ''}</h3>
         ${c.profile ? `<p class="char-profile">${pick(c.profile)}</p>` : ''}
-        <div class="char-cv"><span>CV</span><span>${pick(c.cv)}</span></div>
+        ${c.cv && pick(c.cv) ? `<div class="char-cv"><span>CV</span><span>${pick(c.cv)}</span></div>` : ''}
         <p class="char-quote">${pick(c.quote)}</p>
         <p class="char-bio">${pick(c.bio)}</p>
         <div class="char-tags">${tags.map((t) => `<span class="char-tag">${t}</span>`).join('')}</div>

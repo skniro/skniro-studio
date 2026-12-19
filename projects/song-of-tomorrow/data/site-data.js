@@ -417,7 +417,6 @@ window.SOT_DATA = {
       },
       accent: '#2d9cb4',
       portrait: './assets/char-aria.webp',
-      cv: { zh: '待公布', ja: '未定', en: 'TBA' },
       quote: {
         zh: '「一具能够歌唱的机械人偶，在旅途中逐渐理解何为情感。」',
         ja: '「歌うことのできる機械人形は、旅の途中で少しずつ心を知っていく。」',
@@ -450,7 +449,6 @@ window.SOT_DATA = {
       },
       accent: '#465a72',
       portrait: './assets/char-companion.webp',
-      cv: { zh: '待公布', ja: '未定', en: 'TBA' },
       quote: {
         zh: '「因为害怕离别，所以一度拒绝开始新的相遇。」',
         ja: '「別れを恐れるあまり、新しい出会いを遠ざけてきた。」',
