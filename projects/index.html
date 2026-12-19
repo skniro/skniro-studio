@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>项目与主题库 · SKNIRO MONTAVERINA SOFTWARE</title>
+  <meta name="description" content="浏览 SKNIRO MONTAVERINA SOFTWARE 旗下 Ren'Py 8 纯 SVG 视觉小说 UI 主题、开源核心框架 Project Lyra AVG Template 与合作伙伴计划作品《明日之歌》。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SKNIRO MONTAVERINA SOFTWARE">
+  <meta property="og:title" content="项目与主题库 · SKNIRO MONTAVERINA SOFTWARE">
+  <meta property="og:description" content="UI 主题、开源三层解耦 AVGTemplate 框架与合作伙伴计划作品索引。">
+  <meta property="og:image" content="../assets/og-studio.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="项目与主题库 · SKNIRO MONTAVERINA SOFTWARE">
+  <meta name="twitter:description" content="UI 主题、开源三层解耦 AVGTemplate 框架与合作伙伴计划作品索引。">
+  <meta name="twitter:image" content="../assets/og-studio.png">
+  <meta name="theme-color" content="#f6f7fa">
+  <link rel="icon" type="image/png" href="../assets/brand/skniro-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles/home.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "项目 · SKNIRO MONTAVERINA SOFTWARE",
+    "description": "SKNIRO 工作室发布的 UI 主题、开源 Ren'Py 8 模板与合作伙伴计划作品。",
+    "publisher": {
+      "@type": "Organization",
+      "name": "SKNIRO / MONTAVERINA SOFTWARE",
+      "url": "https://www.skniro.org/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Shared Header Template (loaded from ../partials/header.html) -->
+  <div id="new-header" data-root="../" data-home="../" data-nav="projects" data-extra="sot"></div>
+
+  <main>
+    <section class="sub-hero hero-wash">
+      <div class="container sub-hero-inner">
+        <p class="sub-kicker" data-i18n="kicker">SKNIRO CATALOG</p>
+        <h1 class="sub-title" data-i18n="h1">项目</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" role="tablist" aria-label="按类型筛选">
+            <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-tab" data-i18n="f.all">全部</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="theme" class="filter-tab" data-i18n="f.theme">UI 主题</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="template" class="filter-tab" data-i18n="f.template">开源框架</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="partner" class="filter-tab" data-i18n="f.partner">合作伙伴计划</button>
+          </div>
+          <span class="filter-count tabular-nums" id="filterCount"></span>
+        </div>
+
+        <div id="projectGrid" class="projects-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer Template (loaded from ../partials/footer.html) -->
+  <div id="new-footer" data-root="../" data-home="../" data-footer="extended"></div>
+
+  <script src="../scripts/layout.js"></script>
+  <script src="../data/catalog.js"></script>
+  <script>
+    (() => {
+      'use strict';
+      const htmlEl = document.documentElement;
+      const params = new URLSearchParams(location.search);
+
+      const DICT = {
+        zh: {
+          'meta.title': '项目与主题库 · SKNIRO / MONTAVERINA SOFTWARE',
+          'meta.desc': "浏览 SKNIRO 旗下 Ren'Py 8 纯 SVG 视觉小说 UI 主题、开源核心框架与合作伙伴计划作品《明日之歌》。",
+          'nav.home': '首页', 'nav.projects': '项目与主题', 'nav.partners': '合作伙伴', 'nav.sot': '明日之歌', 'nav.main': '主站',
+          'kicker': 'SKNIRO CATALOG',
+          'h1': '项目与主题库',
+          'f.all': '全部', 'f.theme': 'UI 主题', 'f.template': '开源框架', 'f.partner': '合作伙伴计划',
+          'count': '当前显示 {n} 个条目',
+          'cta.open': '查看详情', 'cta.repo': '访问 GitHub', 'cta.itch': 'itch.io',
+        },
+        ja: {
+          'meta.title': 'プロジェクト・テーマ庫 · SKNIRO / MONTAVERINA SOFTWARE',
+          'meta.desc': "SKNIRO が公開する Ren'Py 8 ピュアSVG UIテーマ、オープンソース基盤、パートナー作品の一覧。",
+          'nav.home': 'ホーム', 'nav.projects': 'プロジェクト', 'nav.partners': 'パートナー', 'nav.sot': '明日之歌', 'nav.main': 'メインサイト',
+          'kicker': 'SKNIRO CATALOG',
+          'h1': 'プロジェクト・テーマ庫',
+          'f.all': 'すべて', 'f.theme': 'UIテーマ', 'f.template': 'オープンソース', 'f.partner': 'パートナー',
+          'count': '{n} 件を表示中',
+          'cta.open': '詳細を見る', 'cta.repo': 'GitHub へ', 'cta.itch': 'itch.io',
+        },
+        en: {
+          'meta.title': 'Projects & Themes · SKNIRO / MONTAVERINA SOFTWARE',
+          'meta.desc': "Browse pure-SVG Ren'Py 8 UI themes, our open-source AVGTemplate core, and Partner Program titles from SKNIRO.",
+          'nav.home': 'Home', 'nav.projects': 'Projects', 'nav.partners': 'Partners', 'nav.sot': 'Song of Tomorrow', 'nav.main': 'Main Site',
+          'kicker': 'SKNIRO CATALOG',
+          'h1': 'Projects & Themes',
+          'f.all': 'All', 'f.theme': 'UI Themes', 'f.template': 'Open Source', 'f.partner': 'Partner Program',
+          'count': 'Showing {n} entries',
+          'cta.open': 'View details', 'cta.repo': 'Open GitHub', 'cta.itch': 'itch.io',
+        },
+      };
+
+      let lang = 'zh';
+      let filter = params.get('filter') || 'all';
+      if (!['all', 'theme', 'template', 'partner'].includes(filter)) filter = 'all';
+      const grid = document.getElementById('projectGrid');
+      const countEl = document.getElementById('filterCount');
+
+      const render = () => {
+        const d = DICT[lang] || DICT.zh;
+        const list = window.SKNIRO_CATALOG.projects.filter((p) => filter === 'all' || p.category === filter);
+        const cards = list.map((p) => {
+          const ext = p.isExternal ? ' target="_blank" rel="noopener"' : '';
+          const primaryLabel = p.isExternal ? d['cta.repo'] : d['cta.open'];
+          const extra = p.external
+            ? `<a class="text-link" href="${p.external.url}" target="_blank" rel="noopener">${d[p.external.labelKey] || 'itch.io'} ↗</a>`
+            : '';
+          return `
+            <article class="proj-card">
+              <a class="proj-media" href="${p.href}"${ext}>
+                <img src="${p.cover}" alt="${p.title[lang] || p.title.zh}" width="${p.coverW || 960}" height="${p.coverH || 540}" loading="lazy">
+              </a>
+              <div class="proj-accent" style="background:${p.accent}"></div>
+              <div class="proj-head-row">
+                <a class="proj-title" href="${p.href}"${ext}>${p.title[lang] || p.title.zh}</a>
+                <span class="proj-tag">${p.tag[lang] || p.tag.zh}</span>
+              </div>
+              <p class="proj-desc">${p.summary[lang] || p.summary.zh}</p>
+              <div class="proj-foot">
+                <span class="proj-meta">${p.meta.join(' · ')}</span>
+                <div class="proj-actions">
+                  ${extra}
+                  <a class="text-link" href="${p.href}"${ext}>${primaryLabel} →</a>
+                </div>
+              </div>
+            </article>`;
+        }).join('');
+
+        grid.innerHTML = cards;
+        countEl.textContent = d.count.replace('{n}', String(list.length));
+        document.querySelectorAll('.filter-tab').forEach((t) => {
+          t.setAttribute('aria-selected', String(t.dataset.filter === filter));
+        });
+      };
+
+      const setLang = (next) => {
+        lang = DICT[next] ? next : 'zh';
+        const d = DICT[lang];
+        htmlEl.lang = lang === 'zh' ? 'zh-CN' : lang;
+        document.title = d['meta.title'];
+        const metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc) metaDesc.setAttribute('content', d['meta.desc']);
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const v = d[el.dataset.i18n] ?? DICT.zh[el.dataset.i18n];
+          if (v != null) el.textContent = v;
+        });
+        document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+          const v = d[el.dataset.i18nHtml] ?? DICT.zh[el.dataset.i18nHtml];
+          if (v != null) el.innerHTML = v;
+        });
+        document.querySelectorAll('.lang-btn').forEach((b) => {
+          const on = b.dataset.lang === lang;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-pressed', String(on));
+        });
+        render();
+        try { localStorage.setItem('skniro-lang', lang); } catch (_) {}
+      };
+
+      const bindLangButtons = () => {
+        document.querySelectorAll('.lang-btn').forEach((b) => {
+          if (b.dataset.bound === '1') return;
+          b.dataset.bound = '1';
+          b.addEventListener('click', () => setLang(b.dataset.lang));
+        });
+      };
+      bindLangButtons();
+      document.querySelectorAll('.filter-tab').forEach((b) => {
+        b.addEventListener('click', () => {
+          filter = b.dataset.filter;
+          render();
+        });
+      });
+
+      let savedLang = null;
+      try { savedLang = localStorage.getItem('skniro-lang'); } catch (_) {}
+      setLang(params.get('lang') || savedLang || 'zh');
+
+      window.SkniroLayout?.ready.then(() => {
+        bindLangButtons();
+        setLang(lang);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Yumeiro Pastel Pop · Pure-SVG Ren'Py 8 UI Kit &amp; VN Template</title>
+  <meta name="description" content="Yumeiro Pastel Pop is a production-ready Ren'Py 8.x (1920×1080) visual novel UI kit and modular AVG template in a crisp Japanese pastel macaron pop style, with a built-in Visual Dev Editor and tri-lingual docs.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yumeiro Pastel Pop">
+  <meta property="og:title" content="Yumeiro Pastel Pop · Ren'Py 8 UI Kit &amp; VN Template">
+  <meta property="og:description" content="Pure-SVG pastel visual novel UI kit for Ren'Py 8 with a live Dev Editor, extras hub and one-command release baking.">
+  <meta property="og:image" content="./assets/og-cover.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Yumeiro Pastel Pop · Ren'Py 8 UI Kit &amp; VN Template">
+  <meta name="twitter:description" content="Pure-SVG pastel visual novel UI kit for Ren'Py 8 with a live Dev Editor, extras hub and one-command release baking.">
+  <meta name="twitter:image" content="./assets/og-cover.png">
+  <meta name="theme-color" content="#F9DCEA">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%23E2578F' stroke='%23FFFAFC' stroke-width='4'/%3E%3Cpolygon points='32,13 37,26 51,26 40,35 44,49 32,41 20,49 24,35 13,26 27,26' fill='%23FFE58A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="./assets/layers/s1-scene-3840.webp">
+  <link rel="preload" as="image" href="./assets/layers/s1-mid-3840.webp">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Yumeiro Pastel Pop",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows, macOS, Linux (Ren'Py 8.x)",
+    "url": "https://skniro.itch.io/yumeiro-pastel-pop-pure-svg-renpy-8-ui-kit-vn-template",
+    "author": {
+      "@type": "Person",
+      "name": "skniro",
+      "url": "https://www.skniro.org/"
+    },
+    "description": "A production-ready Ren'Py 8.x (1920x1080) pure-SVG visual novel UI kit and modular AVG template featuring a built-in Visual Dev Editor, tri-lingual Markdown docs, and one-command release baking."
+  }
+  </script>
+</head>
+<body>
+  <div id="stage-loader" aria-hidden="true">
+    <span class="loader-mark">Yumeiro Pastel</span>
+  </div>
+
+  <!-- Corner header: hidden and inert at p = 0 -->
+  <header id="site-header" class="site-header" inert>
+    <div style="display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;">
+      <a href="../" class="wordmark wordmark-back" aria-label="Back to SKNIRO Projects">← SKNIRO</a>
+      <a href="#top" id="wordmark" class="wordmark">Yumeiro Pastel</a>
+    </div>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+      </div>
+      <a class="btn btn-primary" href="https://skniro.itch.io/yumeiro-pastel-pop-pure-svg-renpy-8-ui-kit-vn-template" target="_blank" rel="noopener" data-i18n="cta.itch">Get it on itch.io</a>
+    </div>
+  </header>
+
+  <main id="stage" class="stage" aria-label="Yumeiro Pastel Pop">
+    <!-- Scene: cover sky -->
+    <section class="scene" data-scene="0" aria-hidden="true">
+      <div class="plane" data-depth="scene"><img src="./assets/layers/s1-scene-3840.webp" alt="" width="3840" height="2160"></div>
+      <div class="cover-title-layer" id="cover-title">
+        <h1 class="cover-title" aria-label="Yumeiro Pastel">
+          <span class="cover-line">YUMEIRO</span>
+          <span class="cover-line">PASTEL</span>
+        </h1>
+      </div>
+      <div class="plane" data-depth="mid" data-anchor="bottom"><img src="./assets/layers/s1-mid-3840.webp" alt="" width="3840" height="2160"></div>
+    </section>
+
+    <!-- Scene: rooftop at sunset -->
+    <section class="scene" data-scene="1" aria-hidden="true" data-fx="-6">
+      <div class="plane" data-depth="scene"><img src="./assets/layers/s2-scene-3840.webp" alt="" width="3840" height="2160"></div>
+      <div class="plane" data-depth="mid" data-anchor="bottom"><img src="./assets/layers/s2-mid-3840.webp" alt="" width="3840" height="2160"></div>
+    </section>
+
+    <!-- Scene: starry observatory night -->
+    <section class="scene scene-dark" data-scene="2" aria-hidden="true" data-fx="14">
+      <div class="plane" data-depth="scene"><img src="./assets/layers/s4-scene-3840.webp" alt="" width="3840" height="2160"></div>
+      <div class="plane" data-depth="mid" data-anchor="bottom"><img src="./assets/layers/s4-mid-3840.webp" alt="" width="3840" height="2160"></div>
+      <div class="plane" data-depth="near" data-anchor="bottom"><img src="./assets/layers/s4-near-3840.webp" alt="" width="3840" height="2160"></div>
+    </section>
+
+    <!-- Scene: developer atelier -->
+    <section class="scene" data-scene="3" aria-hidden="true" data-fx="-18">
+      <div class="plane" data-depth="scene"><img src="./assets/layers/s5-scene-3840.webp" alt="" width="3840" height="2160"></div>
+    </section>
+
+    <!-- Scene: finale back in the dream sky -->
+    <section class="scene" data-scene="4" aria-hidden="true">
+      <div class="plane" data-depth="scene"><img src="./assets/layers/s1-scene-3840.webp" alt="" width="3840" height="2160"></div>
+      <div class="plane plane-flip" data-depth="mid" data-anchor="bottom"><img src="./assets/layers/s1-mid-3840.webp" alt="" width="3840" height="2160"></div>
+    </section>
+
+    <!-- Shared one-way cloud wipe band -->
+    <div class="wipe" id="wipe" aria-hidden="true"><img src="./assets/layers/wipe-cloud-3840.webp" alt="" width="3840" height="1986"></div>
+
+    <!-- Copy beats -->
+    <div class="beats">
+      <p class="cover-kicker beat" data-beat="0" data-i18n="cover.line">Pure-SVG Ren'Py 8 UI Kit &amp; Visual Novel Template</p>
+
+      <article class="beat beat-left" data-beat="1" inert>
+        <h2 class="beat-h" data-i18n="b1.h">Every screen your players touch, already drawn</h2>
+        <p class="beat-p" data-i18n="b1.p">A two-page title menu, dialogue with Classic, Touch or Hide quick menus, choice cards, a 5×4 save grid with notes, a backlog that replays voices, and a full preferences suite down to a per-character voice mixer.</p>
+        <div class="thumbs">
+          <button type="button" class="thumb" data-shot="screenshot0003"><img src="./assets/shots/screenshot0003-thumb.webp" alt="" width="640" height="360"><span data-i18n="shot.menu">Title menu</span></button>
+          <button type="button" class="thumb" data-shot="screenshot0007"><img src="./assets/shots/screenshot0007-thumb.webp" alt="" width="640" height="360"><span data-i18n="shot.choice">Dialogue &amp; choices</span></button>
+          <button type="button" class="thumb" data-shot="screenshot0016"><img src="./assets/shots/screenshot0016-thumb.webp" alt="" width="640" height="360"><span data-i18n="shot.save">Save / Load</span></button>
+        </div>
+      </article>
+
+      <article class="beat beat-right beat-light" data-beat="2" inert>
+        <h2 class="beat-h" data-i18n="b2.h">Extras that reward finishing the story</h2>
+        <p class="beat-p" data-i18n="b2.p">Switch on a CG gallery with a fullscreen viewer, a music room, scene replays, an interactive flowchart with SVG connectors, achievements with toast popups and a credits roll. Each module turns on or off in one JSON file.</p>
+        <div class="thumbs">
+          <button type="button" class="thumb" data-shot="screenshot0017"><img src="./assets/shots/screenshot0017-thumb.webp" alt="" width="640" height="360"><span data-i18n="shot.records">Extras hub</span></button>
+          <button type="button" class="thumb" data-shot="screenshot0012"><img src="./assets/shots/screenshot0012-thumb.webp" alt="" width="640" height="360"><span data-i18n="shot.flow">Flowchart</span></button>
+          <button type="button" class="thumb" data-shot="screenshot0010"><img src="./assets/shots/screenshot0010-thumb.webp" alt="" width="640" height="360"><span data-i18n="shot.music">Music room</span></button>
+        </div>
+      </article>
+
+      <article class="beat beat-left" data-beat="3" inert>
+        <h2 class="beat-h" data-i18n="b3.h">Restyle it inside Ren'Py, then ship it locked</h2>
+        <p class="beat-p" data-i18n="b3.p">Open Options in dev mode and the Visual Dev Editor lets you toggle modules, preview #HEX color overrides live and save them back to game/config. The manual and credits are plain Markdown in English, Japanese and Chinese, and one script bakes everything into read-only code for release.</p>
+        <code class="cmd">.\tools\prepare_release.ps1 -Clean -Distribute</code>
+        <div class="thumbs thumbs-2">
+          <button type="button" class="thumb" data-shot="screenshot0006"><img src="./assets/shots/screenshot0006-thumb.webp" alt="" width="640" height="360"><span data-i18n="shot.options">Options + Dev Editor</span></button>
+          <button type="button" class="thumb" data-shot="screenshot0008"><img src="./assets/shots/screenshot0008-thumb.webp" alt="" width="640" height="360"><span data-i18n="shot.manual">Markdown manual</span></button>
+        </div>
+      </article>
+
+      <article class="beat beat-center" data-beat="4" inert>
+        <h2 class="beat-h" data-i18n="b4.h">Start your pastel visual novel today</h2>
+        <p class="beat-p" data-i18n="b4.p">A ready-to-run Ren'Py 8.x project at 1920×1080 with a playable test flow, the modular AVGTemplate v2.0.0 core and the YumeiroPastel SVG theme. The base template is open source.</p>
+        <div class="itch-wrap" id="itch-wrap">
+          <iframe id="itch-embed" title="Yumeiro Pastel Pop on itch.io" frameborder="0" src="https://itch.io/embed/5655867" width="552" height="167" loading="lazy"><a href="https://skniro.itch.io/yumeiro-pastel-pop-pure-svg-renpy-8-ui-kit-vn-template">Yumeiro Pastel Pop · Pure-SVG Ren'Py 8 UI Kit &amp; VN Template by skniro</a></iframe>
+        </div>
+        <div class="finale-actions">
+          <button type="button" class="btn btn-primary" data-open="dlg-included" data-i18n="cta.included">What's included</button>
+          <button type="button" class="btn btn-ghost" data-open="dlg-start" data-i18n="cta.start">Quick start</button>
+          <button type="button" class="btn btn-ghost" data-shot="screenshot0003" data-i18n="cta.shots">All screenshots</button>
+          <a class="btn btn-ghost" href="https://github.com/skniro/Project-Lyra-AVG-Template" target="_blank" rel="noopener" data-i18n="cta.github">Open-source base on GitHub</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <div id="scroll-track" class="scroll-track" aria-hidden="true"></div>
+
+  <!-- What's included -->
+  <dialog id="dlg-included" class="dlg" aria-labelledby="dlg-included-h">
+    <div class="dlg-card">
+      <header class="dlg-head">
+        <h2 id="dlg-included-h" data-i18n="inc.h">What's in Yumeiro Pastel Pop</h2>
+        <button type="button" class="btn btn-ghost btn-sm" data-close data-i18n="ui.close">Close</button>
+      </header>
+      <div class="dlg-body" data-i18n-html="inc.body"></div>
+    </div>
+  </dialog>
+
+  <!-- Quick start -->
+  <dialog id="dlg-start" class="dlg" aria-labelledby="dlg-start-h">
+    <div class="dlg-card">
+      <header class="dlg-head">
+        <h2 id="dlg-start-h" data-i18n="qs.h">Quick start</h2>
+        <button type="button" class="btn btn-ghost btn-sm" data-close data-i18n="ui.close">Close</button>
+      </header>
+      <div class="dlg-body" data-i18n-html="qs.body"></div>
+    </div>
+  </dialog>
+
+  <!-- Screenshot lightbox -->
+  <dialog id="dlg-shots" class="dlg dlg-wide" aria-labelledby="shot-caption">
+    <div class="dlg-card">
+      <header class="dlg-head">
+        <div class="dlg-title-group">
+          <h2 id="shot-caption">Title menu</h2>
+          <span class="shot-counter" id="shot-counter">1 / 11</span>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" data-close data-i18n="ui.close">Close</button>
+      </header>
+      <div class="shot-stage">
+        <button type="button" class="shot-nav" id="shot-prev" aria-label="Previous screenshot">‹</button>
+        <img id="shot-img" src="./assets/shots/screenshot0003.webp" alt="" width="1600" height="900">
+        <button type="button" class="shot-nav" id="shot-next" aria-label="Next screenshot">›</button>
+      </div>
+      <nav class="shot-strip" id="shot-strip" aria-label="Screenshots"></nav>
+    </div>
+  </dialog>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<header class="sot-nav" id="sotNav">
+  <a class="sot-logo" href="{{PAGE_PREFIX}}#top">
+    <strong data-i18n="brand.title">明日之歌</strong>
+    <span>Song of Tomorrow</span>
+  </a>
+
+  <nav class="sot-menu" aria-label="Main navigation">
+    <a href="{{PAGE_PREFIX}}#top" data-nav="top">TOP</a>
+    <a href="{{PAGE_PREFIX}}#news" data-nav="news">NEWS</a>
+    <a href="{{PAGE_PREFIX}}#story" data-nav="story">STORY</a>
+    <a href="{{PAGE_PREFIX}}#character" data-nav="character">CHARACTER</a>
+    <a href="{{PAGE_PREFIX}}#gallery" data-nav="gallery">GALLERY</a>
+    <a href="{{PAGE_PREFIX}}#spec" data-nav="spec">SPEC</a>
+    <a href="{{ROOT}}news.html" data-nav="newsPage">ALL NEWS</a>
+    <a href="{{PAGE_PREFIX}}#spec" class="nav-steam-pill" id="navSteamLink">Steam</a>
+  </nav>
+
+  <div class="sot-nav-right">
+    <div class="sot-lang-switch" role="group" aria-label="Language">
+      <button type="button" class="sot-lang-btn is-active" data-lang="zh" aria-pressed="true">中文</button>
+      <button type="button" class="sot-lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+      <button type="button" class="sot-lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button type="button" class="burger" id="burgerBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+<div class="mobile-drawer" id="mobileDrawer">
+  <a href="{{PAGE_PREFIX}}#top">TOP</a>
+  <a href="{{PAGE_PREFIX}}#news">NEWS</a>
+  <a href="{{PAGE_PREFIX}}#story">STORY</a>
+  <a href="{{PAGE_PREFIX}}#character">CHARACTER</a>
+  <a href="{{PAGE_PREFIX}}#gallery">GALLERY</a>
+  <a href="{{PAGE_PREFIX}}#spec">SPEC / Steam</a>
+  <a href="{{ROOT}}news.html">ALL NEWS →</a>
+  <div class="mobile-lang-row">
+    <div class="sot-lang-switch" role="group" aria-label="Language">
+      <button type="button" class="sot-lang-btn is-active" data-lang="zh" aria-pressed="true">中文</button>
+      <button type="button" class="sot-lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+      <button type="button" class="sot-lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</div>

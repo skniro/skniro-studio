@@ -1,0 +1,53 @@
+<header id="siteHeader" class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="{{HOME_HREF}}" class="brand-anchor" aria-label="SKNIRO MONTAVERINA SOFTWARE 首页">
+        <img class="logo-light" src="{{ROOT}}assets/brand/skniro-logo.png" alt="SKNIRO MONTAVERINA SOFTWARE" width="699" height="194">
+        <img class="logo-dark" src="{{ROOT}}assets/brand/skniro-logo-dark.png" alt="SKNIRO MONTAVERINA SOFTWARE" width="576" height="163">
+      </a>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="{{HOME_HREF}}" class="nav-link" data-nav-key="home" data-i18n="nav.home">首页</a>
+        <a href="{{ROOT}}projects/" class="nav-link" data-nav-key="projects" data-i18n="nav.projects">项目与主题</a>
+        <a href="{{ROOT}}projects/song-of-tomorrow/" class="nav-link" data-nav-key="sot" data-i18n="nav.sot">明日之歌</a>
+        <a href="https://www.skniro.org/" class="nav-link" target="_blank" rel="noopener" data-i18n="nav.main">主站</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="zh" aria-pressed="true">中文</button>
+          <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button id="themeToggle" type="button" class="icon-btn" aria-label="切换浅色或深色主题" title="切换浅色或深色主题">
+          <svg class="icon-sun" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
+          </svg>
+        </button>
+        <button id="mobileMenuBtn" type="button" class="icon-btn mobile-menu-btn" aria-label="打开导航菜单" aria-expanded="false">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobileMenu" class="mobile-menu">
+    <a href="{{HOME_HREF}}" data-nav-key="home" data-i18n="nav.home">首页</a>
+    <a href="{{ROOT}}projects/" data-nav-key="projects" data-i18n="nav.projects">项目与主题</a>
+    <a href="{{ROOT}}projects/song-of-tomorrow/" data-nav-key="sot" data-i18n="nav.sot">明日之歌</a>
+    <a href="https://www.skniro.org/" class="nav-link" target="_blank" rel="noopener" data-i18n="nav.main">主站</a>
+    <div class="mobile-lang">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn is-active" data-lang="zh" aria-pressed="true">中文</button>
+        <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </div>
+</header>

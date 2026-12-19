@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SKNIRO / MONTAVERINA SOFTWARE · 游戏主题与独立游戏子工作室</title>
+  <meta name="description" content="SKNIRO MONTAVERINA SOFTWARE是专注于游戏界面主题、模块化视觉小说框架与独立游戏合作的子工作室。旗下包含 Yumeiro Pastel Pop、Project Lyra AVG Template 与合作伙伴计划作品《明日之歌》。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SKNIRO MONTAVERINA SOFTWARE">
+  <meta property="og:title" content="SKNIRO MONTAVERINA SOFTWARE">
+  <meta property="og:description" content="专注于 Ren'Py 8 纯 SVG 游戏界面主题、开源模块化 AVG 框架与独立游戏合作展示。">
+  <meta property="og:image" content="./assets/og-studio.png">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SKNIRO MONTAVERINA SOFTWARE">
+  <meta name="twitter:description" content="游戏 UI 主题、开源 Ren'Py 模板与合作伙伴计划。">
+  <meta name="twitter:image" content="./assets/og-studio.png">
+  <meta name="theme-color" content="#f6f7fa">
+  <link rel="icon" type="image/png" href="./assets/brand/skniro-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles/home.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "SKNIRO / MONTAVERINA SOFTWARE",
+    "alternateName": "SKNIRO Studio",
+    "url": "https://www.skniro.org/",
+    "description": "专注于游戏界面主题、模块化视觉小说框架与独立游戏合作的子工作室。",
+    "sameAs": [
+      "https://github.com/skniro/Project-Lyra-AVG-Template"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Shared Header Template (loaded from ./partials/header.html) -->
+  <div id="new-header" data-root="./" data-home="#home" data-nav="home"></div>
+
+  <main>
+    <!-- Monumental Editorial Hero -->
+    <section id="home" class="hero-section hero-wash">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 class="hero-display" data-i18n-html="hero.h1">描绘世界，<br>启迪故事。</h1>
+        </div>
+
+        <!-- Wide Flagship Spotlight Stage -->
+        <a href="./projects/song-of-tomorrow/" class="spotlight" aria-label="查看合作伙伴计划《明日之歌》详情">
+          <img src="./assets/song-of-tomorrow/kv-sunset.webp" alt="《明日之歌》黄昏麦田与灯塔主视觉" width="1920" height="1080">
+          <div class="spotlight-veil"></div>
+          <div class="spotlight-meta">
+            <div>
+              <p class="spotlight-eyebrow" data-i18n="spot.tag">合作伙伴计划 · 废土公路视觉小说</p>
+              <p class="spotlight-title" data-i18n="spot.title">《明日之歌》</p>
+              <p class="spotlight-desc" data-i18n="spot.desc">献给未来的终曲。首批四张 2K 宣传图已上线，点击浏览完整画廊与后续情报。</p>
+            </div>
+            <span class="spotlight-cta"><span data-i18n="spot.cta">查看宣传图与详情</span><span aria-hidden="true">→</span></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Projects & Themes Editorial Gallery -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="text-heading" data-i18n="proj.h">项目与主题</h2>
+            <p data-i18n="proj.p">收录工作室已发布的 UI 主题、开源核心框架及合作伙伴计划作品，后续新主题将持续在此更新。</p>
+          </div>
+          <div id="projectFilters" class="filter-tabs" role="tablist" aria-label="按类型筛选">
+            <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-tab" data-i18n="f.all">全部</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="theme" class="filter-tab" data-i18n="f.theme">UI 主题</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="template" class="filter-tab" data-i18n="f.template">开源框架</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="partner" class="filter-tab" data-i18n="f.partner">合作伙伴计划</button>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+
+        <div class="section-more-row">
+          <a href="./projects/" class="btn-outline btn-sm">
+            <span data-i18n="proj.moreBtn">进入项目与主题库</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partner Program Editorial Band -->
+    <section id="partners" class="section">
+      <div class="container">
+        <div class="partner-split">
+          <a href="./projects/song-of-tomorrow/" class="partner-media">
+            <img src="./assets/song-of-tomorrow/kv-coast.webp" alt="《明日之歌》海岸花海与皮卡宣传图" width="1920" height="1080" loading="lazy">
+          </a>
+          <div class="partner-copy">
+            <p class="partner-kicker" data-i18n="part.k">SKNIRO 合作伙伴计划</p>
+            <h2 class="text-heading" data-i18n="part.h">携手独立团队共创《明日之歌》</h2>
+            <div class="partner-actions">
+              <a href="./projects/song-of-tomorrow/" class="btn-primary btn-sm">
+                <span data-i18n="part.cta1">进入《明日之歌》画廊</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="./partners/" class="btn-outline btn-sm" data-i18n="part.cta2">了解合作伙伴计划</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer Template (loaded from ./partials/footer.html) -->
+  <div id="new-footer" data-root="./" data-home="#home"></div>
+
+  <script src="./scripts/layout.js"></script>
+  <script src="./data/catalog.js"></script>
+  <script src="./scripts/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>游戏资讯 · 明日之歌 Song of Tomorrow</title>
+  <meta name="description" content="末世公路视觉小说《明日之歌》全部游戏资讯、宣传图更新与 Steam 发行动态。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="明日之歌 · Song of Tomorrow">
+  <meta property="og:title" content="游戏资讯 · 明日之歌 Song of Tomorrow">
+  <meta property="og:description" content="《明日之歌》官方公告、先行宣传图公开与 Steam 发行动态归档。">
+  <meta property="og:image" content="./assets/og-cover.png">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="游戏资讯 · 明日之歌 Song of Tomorrow">
+  <meta name="twitter:description" content="《明日之歌》官方公告、先行宣传图公开与 Steam 发行动态归档。">
+  <meta name="twitter:image" content="./assets/og-cover.png">
+  <meta name="theme-color" content="#eaf3f7">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172333'/%3E%3Cpolygon points='32,12 44,32 32,52 20,32' fill='%235bc2d6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "游戏资讯 · 明日之歌 Song of Tomorrow",
+    "description": "末世公路视觉小说《明日之歌》全部游戏资讯、宣传图更新与 Steam 发行动态。"
+  }
+  </script>
+</head>
+<body>
+  <!-- Shared Header Template (loaded from ./partials/header.html) -->
+  <div id="new-header" data-root="./" data-page="news" data-prefix="./index.html"></div>
+
+  <main>
+    <section class="news-hero">
+      <div class="wrap">
+        <div class="sec-head" style="margin-bottom:0;">
+          <h1 class="sec-en" style="margin:0;">NEWS</h1>
+          <div class="sec-divider"><span class="diamond"></span></div>
+          <p class="sec-zh" data-i18n="news.pageSub">游戏资讯 · 公告 · 视觉公开 · Steam 动态</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" style="padding-top:2.8rem;">
+      <div class="wrap" style="max-width:860px;">
+        <div class="news-toolbar">
+          <div class="filter-row" role="tablist" aria-label="按分类筛选资讯">
+            <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-cat="all" data-i18n="cat.all">全部</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="notice" data-i18n="cat.notice">公告</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="visual" data-i18n="cat.visual">视觉</button>
+            <button type="button" class="filter-pill" role="tab" aria-selected="false" data-cat="steam" data-i18n="cat.steam">Steam</button>
+          </div>
+          <span class="news-count tabular-nums" id="newsCount"></span>
+        </div>
+
+        <div id="newsArticles"></div>
+
+        <div class="center-cta">
+          <a href="./index.html" class="btn btn-ghost" data-i18n="news.backHome">← 返回《明日之歌》官网首页</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer Template (loaded from ./partials/footer.html) -->
+  <div id="new-footer" data-root="./" data-back="integrated" data-prefix="./index.html"></div>
+
+  <script src="./data/site-data.js"></script>
+  <script src="./scripts/layout.js"></script>
+  <script>
+    (() => {
+      'use strict';
+      const D = window.SOT_DATA;
+      const L = window.SotLayout;
+      const box = document.getElementById('newsArticles');
+      const countEl = document.getElementById('newsCount');
+      const params = new URLSearchParams(location.search);
+      const mapLegacy = { '公告': 'notice', '视觉': 'visual', 'Steam': 'steam' };
+      const rawCat = mapLegacy[params.get('cat')] || params.get('cat');
+      const validCats = ['all', 'notice', 'visual', 'steam'];
+      let cat = validCats.includes(rawCat) ? rawCat : 'all';
+
+      const catLabel = (k) => {
+        if (k === 'notice' || k === '公告') return L.t('cat.notice') || '公告';
+        if (k === 'visual' || k === '视觉') return L.t('cat.visual') || '视觉';
+        if (k === 'steam' || k === 'Steam') return L.t('cat.steam') || 'Steam';
+        return k;
+      };
+
+      const render = () => {
+        const list = D.news.filter((n) => cat === 'all' || n.category === cat || mapLegacy[n.category] === cat);
+        countEl.textContent = list.length === 1 && L.getLang() === 'en'
+          ? '1 article'
+          : (L.t('news.count') || '共 {n} 条资讯').replace('{n}', String(list.length));
+        document.querySelectorAll('.filter-pill').forEach((b) => {
+          const on = b.dataset.cat === cat;
+          b.classList.toggle('is-active', on);
+          b.setAttribute('aria-selected', String(on));
+        });
+        box.innerHTML = list.map((n) => {
+          const paras = Array.isArray(n.body) ? n.body : (n.body[L.getLang()] || n.body.zh || []);
+          return `
+            <article class="news-article" id="${n.id}">
+              <div style="display:flex;align-items:center;gap:.75rem;flex-wrap:wrap;">
+                <span class="news-date">${n.date}</span>
+                <span class="news-cat" data-cat="${n.category}">${catLabel(n.category)}</span>
+              </div>
+              <h2>${L.pick(n.title)}</h2>
+              ${paras.map((p) => `<p>${p}</p>`).join('')}
+            </article>`;
+        }).join('') || `<p style="color:var(--ink-muted);">${L.t('news.empty') || '暂无该分类资讯。'}</p>`;
+      };
+
+      document.querySelectorAll('.filter-pill').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          cat = btn.dataset.cat;
+          render();
+        });
+      });
+
+      L.onLang(render);
+      L.ready.then(render);
+      render();
+
+      if (location.hash) {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target) setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'center' }), 120);
+      }
+    })();
+  </script>
+</body>
+</html>

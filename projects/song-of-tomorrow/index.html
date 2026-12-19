@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>明日之歌 · Song of Tomorrow — 官方网站</title>
+    <meta name="description" content="末世公路视觉小说《明日之歌》（Song of Tomorrow）官方网站。战后四十年废土世界，流浪机械师伊莱亚斯与歌唱型机械人偶艾莉娅（LRY-07）踏上寻找生命与离别意义的公路旅程。">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="明日之歌 · Song of Tomorrow">
+  <meta property="og:title" content="明日之歌 · Song of Tomorrow">
+  <meta property="og:description" content="献给未来的终曲 · 废土公路视觉小说 · Steam 即将上线">
+  <meta property="og:image" content="./assets/og-cover.png">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="明日之歌 · Song of Tomorrow">
+  <meta name="twitter:description" content="献给未来的终曲 · 废土公路视觉小说 · Steam 即将上线">
+  <meta name="twitter:image" content="./assets/og-cover.png">
+  <meta name="theme-color" content="#eaf3f7">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23172333'/%3E%3Cpolygon points='32,12 44,32 32,52 20,32' fill='%235bc2d6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+JP:wght@500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "明日之歌",
+    "alternateName": "Song of Tomorrow",
+    "genre": "Visual Novel",
+    "gamePlatform": "PC (Steam)",
+    "description": "废土公路视觉小说《明日之歌》（Song of Tomorrow）官方网站，SKNIRO 合作伙伴计划重点作品。"
+  }
+  </script>
+</head>
+<body>
+  <!-- Shared Header Template (loaded from ./partials/header.html) -->
+  <div id="new-header" data-root="./" data-page="home" data-prefix=""></div>
+
+  <main>
+    <!-- 1. TOP: Full-Bleed Key Visual Showcase + Latest News Ticker -->
+    <section class="hero" id="top">
+      <div class="hero-slides" id="heroSlides"></div>
+      <canvas class="hero-motes" id="heroMotes" aria-hidden="true"></canvas>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="wrap hero-bottom">
+        <h1 class="sr-only">明日之歌 · Song of Tomorrow</h1>
+        <div class="hero-badges">
+          <span class="badge badge-steam" data-i18n="hero.b1">Steam · 即将上线</span>
+          <span class="badge" data-i18n="hero.b2">末世公路视觉小说</span>
+          <span class="badge" data-i18n="hero.b3">SKNIRO 合作伙伴计划</span>
+        </div>
+        <div class="hero-row">
+          <a class="hero-ticker" id="heroTicker" href="./news.html">
+            <span class="tag">NEWS</span>
+            <span class="date" id="tickerDate"></span>
+            <span class="txt" id="tickerTitle"></span>
+          </a>
+          <div class="hero-switchers" id="heroSwitchers" role="tablist" aria-label="切换主视觉"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. NEWS: Game News & Announcements -->
+    <section class="sec sec-sky" id="news">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-en">NEWS</span>
+          <div class="sec-divider"><span class="diamond"></span></div>
+          <p class="sec-zh" data-i18n="news.sub">最新资讯与开发动态</p>
+        </div>
+        <div class="news-list" id="newsPreview"></div>
+        <div class="center-cta">
+          <a href="./news.html" class="btn btn-cyan" data-i18n="news.allBtn">查看全部资讯 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STORY / INTRODUCTION -->
+    <section class="sec sec-paper" id="story">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-en">STORY</h2>
+          <div class="sec-divider"><span class="diamond"></span></div>
+          <p class="sec-zh" data-i18n="story.sub">献给未来的终曲 · 故事与世界观</p>
+        </div>
+
+        <div class="story-card">
+          <div class="story-text">
+            <p class="story-catch" data-i18n="story.catch">「即使所有相遇最终都会迎来离别，也不要因此失去再次出发的勇气。」</p>
+            <h3 class="story-lead" data-i18n-html="story.lead">沿着海岸麦田与灯塔，<br>踏上通往明日的公路旅程。</h3>
+            <p data-i18n="story.p1">毁灭性战争结束约四十年后，曾经高度发达的文明早已衰落，大量城市化作废墟。人类在旧时代遗留的残骸边缘重建聚居地，依靠回收零件与修缮旧设备缓慢生活。</p>
+            <p data-i18n-html="story.p2">流浪机械师<strong>伊莱亚斯</strong>习惯独来独往，因过去的失去而不愿再建立亲密关系。直到某夜，他在死城废墟中遇见了编号 <strong>LRY-07</strong> 的歌唱型机械人偶<strong>艾莉娅</strong>——她能歌唱，却不懂何为悲伤与思念。</p>
+            <div class="story-note" data-i18n="story.note">本作采用单元剧式公路结构，贯穿「现实旅程」与「麦田回忆」双线叙事，全五章（含第 1.5 章间章与双结局）。</div>
+          </div>
+          <div class="story-visual">
+            <img src="./assets/kv-sunset.webp" alt="黄昏麦田与远方灯塔" width="1920" height="1080" loading="lazy">
+          </div>
+        </div>
+
+        <div class="theme-strip" id="themeStrip"></div>
+
+        <div class="lore-block">
+          <h3 class="sub-block-title" data-i18n="world.h">WORLD · 世界观背景</h3>
+          <div class="world-grid" id="worldGrid"></div>
+        </div>
+
+        <div class="lore-block">
+          <h3 class="sub-block-title" data-i18n="chapters.h">CHAPTERS · 全五章篇章结构</h3>
+          <div class="chapter-grid" id="chapterGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CHARACTER -->
+    <section class="sec sec-sky" id="character">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="sec-en">CHARACTER</h2>
+          <div class="sec-divider"><span class="diamond"></span></div>
+          <p class="sec-zh" data-i18n="char.sub">登场角色</p>
+        </div>
+        <div class="char-tabs" id="charTabs" role="tablist" aria-label="切换主角"></div>
+        <div class="char-stage" id="charStage"></div>
+
+        <div class="lore-block">
+          <h3 class="sub-block-title" data-i18n="subchar.h">SUB CHARACTERS · 旅途中的人们</h3>
+          <p class="sub-block-lead" data-i18n="subchar.lead">公路片式的单元故事中，九位性格各异的配角将陪伴伊莱亚斯与艾莉娅走过苇岸镇、雾岬镇、霜林镇与听风驿。</p>
+          <div class="subchar-grid" id="subCharGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. GALLERY -->
+    <section class="sec sec-paper" id="gallery">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-en">GALLERY</span>
+          <div class="sec-divider"><span class="diamond"></span></div>
+          <p class="sec-zh" data-i18n="gal.sub">先行宣传图画廊</p>
+        </div>
+        <div class="gal-grid" id="galGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. SPEC / PRODUCT & STEAM -->
+    <section class="sec sec-sky" id="spec">
+      <div class="wrap">
+        <div class="sec-head">
+          <span class="sec-en">PRODUCT</span>
+          <div class="sec-divider"><span class="diamond"></span></div>
+          <p class="sec-zh" data-i18n="spec.sub">产品信息与 Steam 发行</p>
+        </div>
+
+        <div class="spec-layout">
+          <div class="spec-table-wrap">
+            <table class="spec-table" id="specTable"></table>
+          </div>
+          <aside class="steam-box">
+            <div class="steam-kicker">COMING TO STEAM</div>
+            <h3 data-i18n="steam.h">Steam 平台即将发行</h3>
+            <p data-i18n="steam.p">《明日之歌》将通过 Steam 平台推出。商店页面与愿望单入口筹备中，公开后将第一时间在资讯页同步。</p>
+            <div style="display:flex;flex-wrap:wrap;gap:.65rem;">
+              <a class="btn btn-steam" id="steamMainBtn" href="#news" aria-disabled="true" data-i18n="steam.btnSoon">Steam 商店页筹备中</a>
+              <a class="btn btn-ghost" href="./news.html" style="background:rgba(255,255,255,.1);color:#f3f8fc;border-color:rgba(255,255,255,.28);" data-i18n="steam.btnNews">查看资讯动态</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer Template (loaded from ./partials/footer.html) -->
+  <div id="new-footer" data-root="./" data-back="integrated" data-prefix=""></div>
+
+  <!-- Lightbox Modal for Gallery -->
+  <dialog class="dlg" id="galDlg" aria-labelledby="galDlgTitle">
+    <div class="dlg-card">
+      <div class="dlg-head">
+        <div class="dlg-title-group">
+          <h2 id="galDlgTitle"></h2>
+          <span class="dlg-counter tabular-nums" id="galDlgCounter">1 / 4</span>
+        </div>
+        <button type="button" class="btn btn-ghost" id="galDlgClose" style="padding:.35rem 1rem;font-size:.84rem;" data-i18n="dlg.close">关闭</button>
+      </div>
+      <div class="dlg-stage">
+        <button type="button" class="dlg-nav" id="galPrev" aria-label="上一张">‹</button>
+        <img id="galDlgImg" src="" alt="" width="1920" height="1080">
+        <button type="button" class="dlg-nav" id="galNext" aria-label="下一张">›</button>
+      </div>
+      <div class="dlg-foot">
+        <span id="galDlgDesc"></span>
+        <span class="dlg-hint" data-i18n="dlg.hint">使用 ← / → 切换，Esc 关闭</span>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="./data/site-data.js"></script>
+  <script src="./scripts/layout.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
